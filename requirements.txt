@@ -1,0 +1,8 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+pandas>=2.0.0
+curl_cffi>=0.7.0        # Chrome TLS impersonation (Akamai CDN突破に必須)
+streamlit>=1.35.0
+plotly>=5.22.0
+# playwright>=1.44.0   # Playwright は現在不要（curl_cffiで代替）
